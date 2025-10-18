@@ -1,6 +1,7 @@
 import React from 'react'
+import { GameOverProps } from '../types'
 
-function GameOver(props) {
+function GameOver(props: GameOverProps) {
   return (
     <div
       id='GameBoard'
